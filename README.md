@@ -17,7 +17,7 @@ Desenvolvo em ambientes macOS (Apple Silicon) e Linux Mint. Minha stack principa
 * **Versionamento:** Git, GitHub Copilot.
 
 ### 💼 Profissional & Pessoal
-* **Experiência:** Atuo como Analista de Sistemas no Detran-RR e tenho histórico no Tribunal de Justiça de Roraima (TJRR).
+* **Experiência:** Atuo como Analista de Sistemas.
 * **Empreendedorismo:** Formalizando e licenciando a **DEVADVENTURE LTDA** em Boa Vista.
 * **Interesses:** Além do código, dedico-me a automação residencial, cuidados com o lar e estratégias de milhas e investimentos.
 
