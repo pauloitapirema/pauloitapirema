@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, sou Paulo Richard Perdiz Itapirema! 👋
 
-<!--
-**pauloitapirema/pauloitapirema** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer & Systems Analyst. Entusiasta de automação, arquitetura de sistemas e soluções baseadas em IA. Transformo problemas complexos em produtos eficientes (Micro-SaaS & Full-stack).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projetos em Destaque
+* **VouViajar:** Um projeto de Micro-SaaS focado em planejamento inteligente de viagens, com fluxo de usuário otimizado para definir título e duração antes da seleção de destinos.
+* **TáLegal:** Assistente projetado para automatizar a conversão de queixas de cidadãos em solicitações formais para o Juizado Especial.
+* **Aura:** Assistente virtual implementado com n8n e integrações de banco de dados para gestão de agendamentos e atendimento clínico.
+
+### 🛠 Tech Stack & Ferramentas
+Desenvolvo em ambientes macOS (Apple Silicon) e Linux Mint. Minha stack principal inclui:
+* **Automação & IA:** n8n, LLM Integrations.
+* **Infraestrutura:** Docker, Portainer.
+* **Dados:** PostgreSQL, Supabase.
+* **Versionamento:** Git, GitHub Copilot.
+
+### 💼 Profissional & Pessoal
+* **Experiência:** Atuo como Analista de Sistemas no Detran-RR e tenho histórico no Tribunal de Justiça de Roraima (TJRR).
+* **Empreendedorismo:** Formalizando e licenciando a **DEVADVENTURE LTDA** em Boa Vista.
+* **Interesses:** Além do código, dedico-me a automação residencial, cuidados com o lar e estratégias de milhas e investimentos.
+
+---
+📍 Boa Vista, Roraima, Brazil
